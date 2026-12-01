@@ -22,13 +22,13 @@ Microsoft Office(Outlook, Word, Excel, Powerpoint)
 Data (Scraping, Cleaning, Manipulation, Visualization, Analysis)
  
 ## Education
-High School
-   Grandview Highschool (Aurora, Co)
+ - High School
+    - Grandview Highschool (Aurora, Co)
     - 3.8 Weighted GPA
     - Football, Lacrosse, Wrestling, German Club, FCA
     - 5 AP courses passed
-College
-  - University of Colorado Denver
+ - College
+    - University of Colorado Denver
     - Dual Major (Data Science, Mathematics)
     - 3.2 GPA
     - Expected Graduation : December 2027
