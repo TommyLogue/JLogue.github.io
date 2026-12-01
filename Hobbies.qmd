@@ -1,0 +1,75 @@
+---
+title: "Hobbies"
+about:
+  template: marquee
+  image: "Snapchat-1608133617.jpg"
+  image-shape: round
+  image-width: 12em
+---
+
+## Sports (Playing)
+
+### Weightlifting
+  - Consistent lifter since Summer 2024
+  - 185 Lb Flat Bench
+  - 285 Lb Back Squat
+  - 505 Lb  Belt Squat
+
+### Golf
+  - Too bad to have a handicap
+  - Best ever through 9 was a 46 (par 36)
+
+### Football
+  - K-11
+  - MLB, RB, EDGE
+  
+### Lacrosse
+  - 3-12
+  - SSDM, M
+  
+### Wrestling
+  - 6-8, 10-11
+  - 152 Lb
+
+## Video Games
+
+Not Competitive
+
+### Online
+  - Rocket League
+  - Apex Legends
+  - Rainbow 6 Siege
+  - Fortnite
+  - Minecraft
+  - Terraria
+  - Call of Duty
+  
+### Solo/2 player
+  - Slime Rancher 1/2
+  - It takes two
+  - Split Fiction
+  - We Were Here Series
+
+## Sports (Watching)
+### Football
+   **Fantasy Football**
+    - 6-6 this season (5 game winning streak)
+    - Commissioner of 12 man League
+    - 116-61 on game picks this season (better than 93 percent)
+   **Watching**
+    - Texans Fan
+    - Lots of Sports Data analysis
+    
+### Others
+   **Lacrosse**
+    - Watch college teams with people I know on them
+    - Casual Fan
+   **Hockey**
+    - Only watch Playoffs
+    - Very Casual Fan
+   **Wrestling**
+    - Watch when there's nothing else to watch
+    - I know top ranked wrestlers, but not much else
+   **UFC**
+    - Watch all big time cards, and some smaller ones
+    - Interested in the usage of different fighting styles, especially in relation       to specific countries.

@@ -1,0 +1,34 @@
+---
+title: "J Logue"
+about:
+  template: trestles
+  image: "20260627_144340~2.jpg"
+  image-shape: round
+  image-width: 12em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:j.logue@UCDenver.edu
+    - icon: instagram
+      text: Instagram
+      href: https://www.instagram.com/tommylogue1011/
+---
+
+## Skills
+Coding (Python(matplotlib,SQL,Pandas,Numpy),R(GGplot,Tidyverse,Quarto))
+ 
+Microsoft Office(Outlook, Word, Excel, Powerpoint)
+ 
+Data (Scraping, Cleaning, Manipulation, Visualization, Analysis)
+ 
+## Education
+High School
+   Grandview Highschool (Aurora, Co)
+    - 3.8 Weighted GPA
+    - Football, Lacrosse, Wrestling, German Club, FCA
+    - 5 AP courses passed
+College
+  - University of Colorado Denver
+    - Dual Major (Data Science, Mathematics)
+    - 3.2 GPA
+    - Expected Graduation : December 2027
